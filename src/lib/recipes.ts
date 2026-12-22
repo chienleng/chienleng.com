@@ -10,7 +10,10 @@ export interface Recipe {
 	prepTime: string;
 	cookTime: string;
 	totalTime: string;
-	/** One plain string per ingredient, amount first. */
+	/**
+	 * One plain string per ingredient, amount first. List at least three: HomeView
+	 * didn't offer its cooking view for a recipe with two.
+	 */
 	ingredients: string[];
 	/**
 	 * HomeView shows one step at a time, so repeat amounts in the text. Write
@@ -99,7 +102,8 @@ export const recipes: Recipe[] = [
 		totalTime: 'PT1H',
 		ingredients: [
 			'2 rice-cooker cups (300 g) short-grain white rice',
-			'400 ml water, plus extra to rinse and soak'
+			'400 ml water, to cook',
+			'Extra water, to rinse and soak'
 		],
 		steps: [
 			{
