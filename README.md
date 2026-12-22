@@ -36,6 +36,8 @@ Site content lives in typed modules under `src/lib/`:
 - `site.ts` — metadata, links (single source of truth)
 - `projects.ts` — selected work
 - `packages.ts` — open-source packages
+- `recipes.ts` — recipes at `/recipes`, with schema.org data for the cooking view on
+  Apple HomeView; covers live in `static/recipes/`
 - `stack.ts` — the tooling list
 
 Edit those to update the page — the routes render from them.
