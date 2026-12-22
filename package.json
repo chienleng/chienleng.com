@@ -20,7 +20,7 @@
 		"gen": "wrangler types"
 	},
 	"dependencies": {
-		"@chienleng/stratum-ui": "^0.12.2"
+		"@chienleng/stratum-ui": "^0.13.0"
 	},
 	"devDependencies": {
 		"@eslint/js": "^10.0.1",
